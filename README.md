@@ -50,10 +50,6 @@ Encapsulamento e modificadores de acesso
 
 Sobrescrita de métodos (override)
 
-📸 Exemplo de Saída (Terminal)
-makefile
-
-
 === Cadastro de Veículos ===
 
 Veículo cadastrado com sucesso!
