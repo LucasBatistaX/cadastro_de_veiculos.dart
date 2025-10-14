@@ -16,23 +16,6 @@ Esse projeto foi criado como exercício prático para aprimorar habilidades em *
 
 ---
 
-## 🧩 Estrutura do Projeto
-
-cadastro_de_veiculos.dart/
-├── bin/
-│ └── main.dart # Arquivo principal de execução
-├── lib/
-│ ├── models/
-│ │ ├── veiculo.dart # Classe base
-│ │ ├── carro.dart # Classe filha
-│ │ └── moto.dart # Outra classe filha
-├── test/
-│ └── veiculo_test.dart # Testes unitários
-├── pubspec.yaml # Configurações e dependências
-└── README.md # Documentação do projeto
-
----
-
 ## 🚀 Funcionalidades
 
 ✅ Cadastro de veículos com atributos personalizados  
